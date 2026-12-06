@@ -1,0 +1,15 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+•  Switch on the computer and open Google Chrome.
+•  Enter https://www.w3schools.com in the address bar and press Enter.
+•  Wait for the webpage to load.
+•  Right-click anywhere on the webpage.
+•  Select Inspect from the menu.
+•  Click on the Network tab in Developer Tools.
+•  Refresh the webpage by pressing Ctrl + R.
+•  Observe the list of network requests displayed in the Network tab.
+•  Click on the first request in the list.
+•  Open the Headers section.
+•  Observe the Request URL, Request Method, Status Code, and Response Headers.
+•  Click on the Response tab to view the data returned by the server.
+•  Record your observations.
